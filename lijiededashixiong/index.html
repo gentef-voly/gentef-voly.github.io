@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>历劫的大师兄总受_仙侠同人设定与社群_角色关系与剧情讨论</title>
+<meta name="description" content="历劫的大师兄总受同人主题站：聚焦仙侠历劫背景下的角色关系设定、剧情走向讨论、人物解读与创作社群，分享历劫设定解析与读者交流。">
+<meta name="keywords" content="历劫的大师兄总受,仙侠同人,角色关系设定,历劫剧情讨论">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="历劫的大师兄总受_仙侠同人设定与社群_角色关系与剧情讨论">
+<meta property="og:description" content="深入了解历劫的大师兄总受的仙侠角色关系设定、剧情走向与人物解读，与同好一起讨论历劫命题下的故事张力。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1c1a2e;
+  --ink-soft:#3b3860;
+  --primary:#6c4cf1;
+  --primary-deep:#4a30c4;
+  --accent:#f2604d;
+  --accent-soft:#ffd9d1;
+  --paper:#f6f5fb;
+  --card:#ffffff;
+  --line:#e3e1f0;
+  --muted:#6b6885;
+  --ok:#1f8a70;
+  --shadow:0 10px 30px rgba(58,46,120,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px}
+h2{font-size:clamp(1.45rem,2.4vw,2.1rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.35rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(100deg,var(--primary-deep),var(--primary) 55%,#8b6bff);
+  color:#fff;font-size:.86rem;padding:.5rem 0;
+}
+.topbar .container{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.topbar a{border-bottom:1px dashed rgba(255,255,255,.6);padding-bottom:1px}
+.topbar a:hover,.topbar a:focus-visible{color:#ffe3a3;outline:none;border-bottom-color:#ffe3a3}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,245,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:radial-gradient(circle at 30% 25%,#9c86ff,var(--primary-deep) 70%);
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 6px 16px rgba(87,62,214,.35);
+}
+.logo small{display:block;font-weight:500;font-size:.7rem;color:var(--muted);letter-spacing:1px}
+.menu-btn{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  color:var(--ink);padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.menu-btn:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:inline-block;padding:.42rem .72rem;border-radius:10px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .2s,color .2s,transform .2s;
+}
+.nav-links a:hover{background:#ece9ff;color:var(--primary-deep);transform:translateY(-1px)}
+.nav-links a:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.nav-links a[aria-current="true"]{background:var(--primary);color:#fff}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    linear-gradient(115deg,rgba(28,26,46,.92),rgba(74,48,196,.86) 62%,rgba(108,76,241,.72)),
+    url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(ellipse at center,rgba(242,96,77,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.7rem,4vw,2.85rem);margin-bottom:.5em;color:#fff}
+.hero h1 em{font-style:normal;color:#ffd27d}
+.hero-lead{font-size:clamp(.98rem,1.3vw,1.1rem);color:#e8e5ff;max-width:46ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.hero-tags span{
+  font-size:.82rem;padding:.28rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;padding:.7rem 1.25rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:focus-visible{outline:3px solid #ffd27d;outline-offset:2px}
+.btn-main{background:#fff;color:var(--primary-deep);box-shadow:0 8px 22px rgba(0,0,0,.22)}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.3)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:#e3e0ff;margin-top:.7rem}
+.hero-stat{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center}
+.hero-stat b{display:block;font-size:1.15rem;color:#ffd27d}
+.hero-stat span{font-size:.75rem;color:#dcd9f7}
+
+/* 通用区块 */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.6rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--primary-deep);
+  background:#ece9ff;padding:.2rem .65rem;border-radius:999px;margin-bottom:.7rem;font-weight:700;
+}
+.sec-head p{color:var(--muted);margin:0}
+.alt{background:#eeeeff}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 2px 10px rgba(58,46,120,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfc7ff}
+.card h3{margin-bottom:.45rem;color:var(--ink)}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:.9rem}
+.card .tagline{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--muted)}
+
+/* 互动按钮 */
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .72rem;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.mini:hover{border-color:var(--primary);color:var(--primary-deep);background:#f4f2ff}
+.mini:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.mini[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary)}
+.mini.liked[aria-pressed="true"]{background:var(--accent);border-color:var(--accent)}
+
+/* 筛选 + 搜索 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.2rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.93rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--primary);outline-offset:1px;border-color:var(--primary)}
+.search-box::before{
+  content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-52%);
+  color:var(--muted);font-size:1.05rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;
+  font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-deep)}
+.chip:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--primary-deep);color:#fff;border-color:var(--primary-deep)}
+.hint{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+.empty{
+  display:none;padding:1.4rem;border:1px dashed #c9c3f5;border-radius:var(--radius);
+  background:#fff;color:var(--muted);text-align:center;
+}
+.empty.show{display:block}
+
+/* 设定表格 */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.93rem}
+caption{caption-side:top;text-align:left;padding:.9rem 1rem;font-weight:700;color:var(--ink-soft);border-bottom:1px solid var(--line)}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f1efff;color:var(--primary-deep);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#faf9ff}
+
+/* 图文 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split img{aspect-ratio:4/3;object-fit:cover}
+.quote{
+  border-left:4px solid var(--primary);padding:.6rem 0 .6rem 1.1rem;margin:1.2rem 0;
+  color:var(--ink-soft);font-style:italic;background:linear-gradient(90deg,#f0eeff,transparent);
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.1rem .2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#c3b8ff;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:700;color:var(--ink);list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.97rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"＋";color:var(--primary);font-weight:800;transition:transform .2s;flex:0 0 auto;
+}
+details[open] summary::after{content:"－"}
+summary:hover{color:var(--primary-deep)}
+summary:focus-visible{outline:2px solid var(--primary);outline-offset:-2px;border-radius:12px}
+details .body{padding:0 1rem 1rem;color:var(--muted);font-size:.94rem;margin:0}
+
+/* 评论 */
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+.comment header{display:flex;align-items:center;gap:.6rem;margin-bottom:.5rem}
+.avatar{
+  width:34px;height:34px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:#e9e6ff;color:var(--primary-deep);font-weight:700;font-size:.85rem;
+}
+.comment .meta{font-size:.78rem;color:var(--muted)}
+.comment p{font-size:.93rem;color:var(--ink-soft);margin:0}
+.comment .acts{margin-top:.6rem;display:flex;gap:.5rem;flex-wrap:wrap}
+.reply{margin-left:1.6rem;padding-left:.9rem;border-left:2px solid var(--line);margin-top:.8rem;font-size:.9rem;color:var(--muted)}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(120deg,#3a2a9e,#6c4cf1 55%,#9c86ff);color:#fff;
+  border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.8rem);text-align:center;
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:#e6e2ff;max-width:56ch;margin:0 auto 1.4rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}
+.sub-form input{
+  flex:1 1 260px;max-width:340px;padding:.72rem 1rem;border-radius:12px;border:none;font-size:.95rem;
+}
+.sub-form input:focus{outline:3px solid #ffd27d;outline-offset:1px}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+footer.site{background:#1c1a2e;color:#c7c4de;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem}
+footer.site a:hover,footer.site a:focus-visible{color:#ffd27d;outline:none;text-decoration:underline}
+footer.site p{font-size:.87rem;color:#a5a2c0}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9490b3;
+}
+.backtop{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:80;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(87,62,214,.45);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{transform:translateY(-3px)}
+.backtop:focus-visible{outline:3px solid #ffd27d;outline-offset:2px}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    box-shadow:0 14px 26px rgba(58,46,120,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .hero-stat{grid-template-columns:repeat(3,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:1.9rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>历劫设定研习进行中：本周新增角色关系条目 12 条，欢迎参与讨论。</span>
+    <a href="#discuss">进入评论区 →</a>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav">
+    <a class="logo" href="#top">
+      <span class="logo-mark">劫</span>
+      <span>历劫的大师兄总受<small>XIANXIA FAN STUDY</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰ 菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top" aria-current="true">首页</a></li>
+      <li><a href="#setting">历劫设定</a></li>
+      <li><a href="#roles">角色关系</a></li>
+      <li><a href="#works">同人作品</a></li>
+      <li><a href="#guide">创作指南</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#discuss">读者讨论</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <h1>历劫的大师兄总受：<em>劫火之下</em>的师门情义与关系张力</h1>
+      <p class="hero-lead">当一位名列首席的大师兄被推入九重天劫的试炼，他既要护住师弟师妹的道心，也要在雷火与人情之间守住自己的路。本站围绕「历劫的大师兄总受」这一仙侠命题，整理历劫机制、角色关系、剧情走向与同人创作讨论，让每一位读者都能找到可参考的设定依据。</p>
+      <div class="hero-tags">
+        <span>仙侠历劫</span><span>大师兄设定</span><span>师门群像</span><span>角色关系</span><span>剧情解析</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-main" href="#setting">查看历劫设定</a>
+        <a class="btn btn-ghost" href="#works">浏览同人作品</a>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=900&q=60" alt="仙山云海之上雷光翻涌，象征大师兄历劫时的九重天雷">
+      <figcaption>云海雷光：历劫之地常见的天象意象，也是大师兄道途转折的起点。</figcaption>
+      <div class="hero-stat">
+        <div><b>9</b><span>重天劫</span></div>
+        <div><b>24</b><span>关系条目</span></div>
+        <div><b>156</b><span>篇讨论</span></div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section id="setting">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">历劫机制</span>
+      <h2>历劫的大师兄总受：设定体系与核心命题</h2>
+      <p>历劫在仙侠叙事中并非单纯的伤害事件，而是一套关于「代价」与「选择」的规则。大师兄之所以成为历劫的承受者，往往源于道心最稳、责任最重，这也是整个角色关系得以展开的根基。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="tagline">01 天雷之劫</span>
+        <h3>雷火淬体与道心试炼</h3>
+        <p>九重天雷从外向内击碎修为壁垒，考验的不只是肉身耐受，更是对过往选择的确认。大师兄在此类历劫中常以「替身承劫」的方式出场，让师弟师妹的修行路上少一道坎。</p>
+        <div class="card-foot"><span>关键词：历劫</span><span>机制解析</span></div>
+      </article>
+      <article class="card">
+        <span class="tagline">02 情劫之困</span>
+        <h3>情念牵绊与自我克制</h3>
+        <p>情劫不以美色为饵，而以「在意之人」为锚。大师兄总受的设定里，情劫往往由师门关系触发，他必须在守护与疏离之间做出取舍，这份克制构成角色魅力的核心。</p>
+        <div class="card-foot"><span>关键词：关系设定</span><span>人物解读</span></div>
+      </article>
+      <article class="card">
+        <span class="tagline">03 业劫之重</span>
+        <h3>旧债清算与因果回响</h3>
+        <p>业劫追溯的是角色过往的决定。一次未能救下的同门、一句未说出口的承诺，都可能在历劫中重新浮现。大师兄的故事因此具备强烈的回溯结构，读者也常借此讨论因果的公平性。</p>
+        <div class="card-foot"><span>关键词：剧情讨论</span><span>因果结构</span></div>
+      </article>
+      <article class="card">
+        <span class="tagline">04 道劫之辨</span>
+        <h3>大道选择与立场冲突</h3>
+        <p>当历劫要求大师兄舍弃某条道路时，角色关系会由此分裂为支持与反对两方。这种立场冲突是群像剧情的发动机，也让「总受」的身份不被简化为被动承受，而具备主动的意志。</p>
+        <div class="card-foot"><span>关键词：道途分歧</span><span>群像张力</span></div>
+      </article>
+      <article class="card">
+        <span class="tagline">05 器劫之失</span>
+        <h3>本命法器崩解与重建</h3>
+        <p>本命法器的碎裂意味着修为与人际关系的双重重置。许多创作者喜欢以「器劫」作为转折点，让大师兄重新审视自己与师弟师妹之间的权重，从而推动关系重新洗牌。</p>
+        <div class="card-foot"><span>关键词：器物设定</span><span>转折设计</span></div>
+      </article>
+      <article class="card">
+        <span class="tagline">06 名劫之誉</span>
+        <h3>声望与人心的再检定</h3>
+        <p>历劫之后的清名是否仍能维持，是名劫的核心。大师兄一旦失去首席之位，师门内部的支持关系便会动摇，这也为读者提供了大量关于信任与误解的讨论空间。</p>
+        <div class="card-foot"><span>关键词：声望危机</span><span>信任议题</span></div>
+      </article>
+    </div>
+    <div class="quote">「劫不是来毁掉一个人的，是来问他：你护住的东西，值不值得你走下去。」——历劫背景下的经典台词结构，也是本站设定讨论的共识前提。</div>
+  </div>
+</section>
+
+<section class="alt" id="roles">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">角色关系</span>
+      <h2>大师兄与师门群像：关系张力一览</h2>
+      <p>在历劫的大师兄总受叙事里，关系不是单向的照料，而是彼此牵引的网络。下表整理了常见的关系类型、互动方式与冲突来源，便于创作者快速对齐设定。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption>师门关系设定参考表（示意整理）</caption>
+        <thead>
+          <tr><th>关系角色</th><th>核心互动</th><th>历劫中的变化</th><th>冲突来源</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>二师兄</td><td>并肩而行的旧友，最懂大师兄的沉默</td><td>在雷劫前夜选择替其守关</td><td>是否应阻止大师兄承劫</td></tr>
+          <tr><td>小师妹</td><td>被庇护者，也是道心最亮的镜子</td><td>因师父之命被迫离开山门</td><td>守护与独立的边界</td></tr>
+          <tr><td>小师弟</td><td>仰慕者，常以模仿回应期许</td><td>暗中收集雷劫记录希望逆转</td><td>崇拜是否变成误读</td></tr>
+          <tr><td>掌门师尊</td><td>规则的制定者，也是压力的来源</td><td>以历劫作为考验而非惩罚</td><td>制度与私情的拉扯</td></tr>
+          <tr><td>宿敌</td><td>同境界的对照者，彼此承认又彼此针对</td><td>历劫期间递出一句提醒</td><td>立场不同而心意相通</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="split" style="margin-top:2rem">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=60" alt="群山之间的云与晨光，对应师门山门与历劫前的宁静">
+      </figure>
+      <div>
+        <h3>关系网的三个支点</h3>
+        <p>第一是信任：历劫意味着风险共享，师门能否在关键时刻递上一只手，决定关系走向。第二是误解：信息不对称是所有冲突的燃料，大师兄习惯独自承担，反而加剧了旁人的不解。第三是成长：当师弟师妹从被保护者变为保护者，角色关系完成闭环，这也是读者最愿意反复讨论的部分。</p>
+        <p>围绕「历劫的大师兄总受」，读者关注的重点通常不在设定本身，而在这些设定如何被具体的人物选择所激活。一个清晰的关系表，往往能让同人故事在开篇就具备可信度。</p>
+        <div class="btn-row">
+          <button class="mini like-btn" data-base="128" aria-pressed="false">赞 128</button>
+          <button class="mini fav-btn" aria-pressed="false">收藏关系表</button>
+          <button class="mini copy-btn" data-text="历劫的大师兄总受_角色关系设定整理">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">同人作品</span>
+      <h2>历劫的大师兄总受：推荐阅读与题材筛选</h2>
+      <p>以下条目按题材分类，涵盖历劫设定解析、关系向短篇与群像长线。使用下方搜索框或标签即可快速筛选，全部内容围绕同一关键词展开。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索标题、题材或角色，如：雷劫、二师兄" aria-label="搜索同人作品">
+      </div>
+      <div class="chips" id="chips">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="雷劫" aria-pressed="false">雷劫</button>
+        <button class="chip" data-cat="情劫" aria-pressed="false">情劫</button>
+        <button class="chip" data-cat="群像" aria-pressed="false">群像</button>
+        <button class="chip" data-cat="解析" aria-pressed="false">解析</button>
+      </div>
+    </div>
+    <p class="hint" id="resultHint">共 6 条内容，当前显示全部。</p>
+
+    <div class="grid grid-3" id="workGrid">
+      <article class="card work" data-cat="雷劫 解析" data-title="九重雷下的师门账簿">
+        <span class="tagline">雷劫 · 解析</span>
+        <h3>九重雷下的师门账簿</h3>
+        <p>逐条拆解大师兄承劫期间的资源分配与情绪变化，说明为何「替身承劫」能激活整条师门关系线，并附可复用的场景清单。</p>
+        <div class="card-foot">
+          <button class="mini like-btn" data-base="96" aria-pressed="false">赞 96</button>
+          <button class="mini fav-btn" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+      <article class="card work" data-cat="情劫 群像" data-title="情念如潮">
+        <span class="tagline">情劫 · 群像</span>
+        <h3>情念如潮：师门夜话十二则</h3>
+        <p>以十二个夜晚的对话串起情劫前的暗线，二师兄的守关、小师妹的远行、掌门师尊的沉默，共同构成历劫前夜的情绪底色。</p>
+        <div class="card-foot">
+          <button class="mini like-btn" data-base="143" aria-pressed="false">赞 143</button>
+          <button class="mini fav-btn" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+      <article class="card work" data-cat="雷劫 群像" data-title="替身承劫的三日">
+        <span class="tagline">雷劫 · 群像</span>
+        <h3>替身承劫的三日</h3>
+        <p>从第一道天雷到最后一道余韵，完整呈现历劫的时间线，并标注每个阶段角色关系的变化节点，方便创作者对齐节奏。</p>
+        <div class="card-foot">
+          <button class="mini like-btn" data-base="87" aria-pressed="false">赞 87</button>
+          <button class="mini fav-btn" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+      <article class="card work" data-cat="解析" data-title="总受设定的主动性讨论">
+        <span class="tagline">解析 · 人物</span>
+        <h3>总受设定的主动性讨论</h3>
+        <p>回应「被动＝扁平」的质疑：大师兄的历劫选择恰恰体现高阶主动性，其克制的背后是清晰的立场与代价计算。</p>
+        <div class="card-foot">
+          <button class="mini like-btn" data-base="204" aria-pressed="false">赞 204</button>
+          <button class="mini fav-btn" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+      <article class="card work" data-cat="情劫 解析" data-title="情劫与道心的边界">
+        <span class="tagline">情劫 · 解析</span>
+        <h3>情劫与道心的边界</h3>
+        <p>讨论情劫引发的取舍是否真的两难，还是叙事为了戏剧性而制造的伪困境，并提供三种更合理的处理方案。</p>
+        <div class="card-foot">
+          <button class="mini like-btn" data-base="72" aria-pressed="false">赞 72</button>
+          <button class="mini fav-btn" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+      <article class="card work" data-cat="群像" data-title="山门旧事录">
+        <span class="tagline">群像 · 长线</span>
+        <h3>山门旧事录：历劫之后</h3>
+        <p>把视角放到历劫结束之后，看关系如何修复、误解如何澄清，以及大师兄重新走上首席之位需要付出的信任成本。</p>
+        <div class="card-foot">
+          <button class="mini like-btn" data-base="118" aria-pressed="false">赞 118</button>
+          <button class="mini fav-btn" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+    </div>
+    <div class="empty" id="emptyState">没有找到匹配的内容，试试「雷劫」「情劫」或角色名，关键词：历劫的大师兄总受。</div>
+  </div>
+</section>
+
+<section class="alt" id="guide">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">创作指南</span>
+      <h2>如何写好历劫的大师兄总受：四条实操建议</h2>
+      <p>设定是骨架，选择才是血肉。以下建议来自本站长期讨论的沉淀，重点是让历劫过程具备因果闭合感，而不是让角色单方面承受。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <h3>一、让历劫有明确成本</h3>
+        <p>每一次承劫都应消耗可计量的东西：修为、声望、关系或时间。成本越具体，读者越能感受到大师兄选择的分量，也更愿意在评论区做量化讨论。</p>
+      </article>
+      <article class="card">
+        <h3>二、把配角写成独立意志</h3>
+        <p>师弟师妹不是观众，而应当拥有自己的判断。哪怕他们的选择与大师兄相左，也能让剧情呈现真实的分歧，避免关系扁平化。</p>
+      </article>
+      <article class="card">
+        <h3>三、给历劫一个可回溯的起点</h3>
+        <p>哪一句承诺、哪一次未曾出手，才是天雷落下的真正理由？具备明确起点的历劫，读起来像一次清算；缺少起点的历劫，则容易沦为场景堆砌。</p>
+      </article>
+      <article class="card">
+        <h3>四、结局允许留下余数</h3>
+        <p>不必让所有关系都在历劫后修复如初。留下一两处未能澄清的误读、一段尚未说出口的话，反而更贴近仙侠叙事的余韵，也为后续创作留出接口。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于历劫的大师兄总受的问答</h2>
+      <p>以下问题整理自读者高频提问，点击标题即可展开查看。</p>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>为什么「大师兄」会成为历劫设定里的高频承受者？</summary>
+        <div class="body">在仙侠叙事里，大师兄通常承担守护与示范的双重职责，其道心稳定度也最高。历劫机制需要有人为整个师门兜底，于是责任最重者自然成为承受者。这种安排既能解释历劫的合理性，也为「总受」的关系位置提供叙事依据——承受并非凭空而来，而是职分与选择叠加的结果。</div>
+      </details>
+      <details>
+        <summary>「总受」在创作讨论里具体指什么？</summary>
+        <div class="body">这里更多指关系位置与情绪承载者的功能，即在多角关系中被多方牵引、成为情感汇聚中心的人。重点并不在被动性，而在于他如何在多方期待中做出独立判断。因此讨论历劫的大师兄总受时，更应关注其选择逻辑与代价意识，而不是简单贴标签。</div>
+      </details>
+      <details>
+        <summary>历劫之后师门关系一定会重新洗牌吗？</summary>
+        <div class="body">不一定。洗牌的程度取决于历劫中发生了什么：若有人主动破局，关系会重组；若各方选择回避，误解会在历劫后继续累积。无论哪种走向，都需要与前期铺垫保持因果一致，这也是判断一篇作品是否扎实的重要依据。</div>
+      </details>
+      <details>
+        <summary>本站内容可以用于创作参考吗？</summary>
+        <div class="body">本站关系表、时间线与解析文章均可作为创作参考素材，欢迎在标注来源的前提下使用；若用于公开连载或二次创作，建议先与实际设定保持一致，并在文末注明所参考的条目名称，方便读者按图索骥。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="discuss">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">读者讨论</span>
+      <h2>读者讨论：历劫的大师兄总受，你更在意哪一层？</h2>
+      <p>点击「展开回复」查看楼中楼，点赞与收藏状态会即时记录在本页。</p>
+    </div>
+
+    <div class="comment" id="c1">
+      <header>
+        <span class="avatar">青</span>
+        <div>
+          <strong>青崖</strong>
+          <div class="meta">2026/12/01 · 参与话题：雷劫机制</div>
+        </div>
+      </header>
+      <p>九重雷劫写成「逐层失去」比写成「逐步变强」更有张力。大师兄每过一重就少一样东西，最后留下的一点才是他真正想护住的，这样的历劫结构读起来很痛，但也很完整。</p>
+      <div class="acts">
+        <button class="mini like-btn" data-base="41" aria-pressed="false">赞 41</button>
+        <button class="mini reply-btn" aria-expanded="false" aria-controls="r1">展开回复</button>
+      </div>
+      <div class="reply" id="r1" hidden>回复青崖：同意。「失去」的清单最好在前文有伏笔，比如某件法器在第三章就出现过异常，这样历劫时碎裂才有回响。</div>
+    </div>
+
+    <div class="comment" id="c2">
+      <header>
+        <span class="avatar">玄</span>
+        <div>
+          <strong>玄砚</strong>
+          <div class="meta">2026/12/02 · 参与话题：关系设定</div>
+        </div>
+      </header>
+      <p>我不太喜欢把历劫写成单纯的牺牲美学。大师兄也可以在某个节点拒绝，拒绝之后关系才真正开始复杂。若所有人都等着他挡雷，那他在承受之外的意志就消失了。</p>
+      <div class="acts">
+        <button class="mini like-btn" data-base="67" aria-pressed="false">赞 67</button>
+        <button class="mini reply-btn" aria-expanded="false" aria-controls="r2">展开回复</button>
+      </div>
+      <div class="reply" id="r2" hidden>回复玄砚：这正是「主动性」讨论的核心。可以在第二重雷劫设计一次犹豫，让他先护住别人再折返，人物立刻立体。</div>
+    </div>
+
+    <div class="comment" id="c3">
+      <header>
+        <span class="avatar">听</span>
+        <div>
+          <strong>听雪</strong>
+          <div class="meta">2026/12/03 · 参与话题：情劫取舍</div>
+        </div>
+      </header>
+      <p>情劫的难点在于不能靠一句「我道心坚定」就过关。最好让他在具体场景里付出可见代价，比如错过一场重要的山门会议，或者亲手毁掉一件旧物。细节落地，读者才信服。</p>
+      <div class="acts">
+        <button class="mini like-btn" data-base="53" aria-pressed="false">赞 53</button>
+      </div>
+    </div>
+
+    <div class="subscribe" style="margin-top:2rem">
+      <h2>订阅历劫设定更新</h2>
+      <p>填写邮箱，即可在每次新增角色关系条目与剧情解析时收到一次通知。我们只发送与「历劫的大师兄总受」相关的内容。</p>
+      <form class="sub-form" id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="你的常用邮箱" aria-label="订阅邮箱">
+        <button class="btn btn-main" type="submit">订阅更新</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>历劫的大师兄总受</h4>
+        <p>一个围绕仙侠历劫设定与师门群像的讨论站点，持续整理角色关系、剧情走向与创作方法，帮助同好把故事讲得更完整。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#setting">历劫设定</a></li>
+          <li><a href="#roles">角色关系</a></li>
+          <li><a href="#works">同人作品</a></li>
+          <li><a href="#guide">创作指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#works">九重天雷</a></li>
+          <li><a href="#works">情劫取舍</a></li>
+          <li><a href="#works">师门群像</a></li>
+          <li><a href="#faq">设定问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与交流</h4>
+        <ul>
+          <li><a href="#discuss">读者讨论区</a></li>
+          <li><a href="#discuss">订阅更新</a></li>
+          <li><span>内容仅供创作讨论</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 历劫的大师兄总受 · 仙侠同人设定与社群</span>
+      <span>页面更新：2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "历劫的大师兄总受",
+      "url": "https://example.com/",
+      "description": "聚焦仙侠历劫背景下的角色关系设定、剧情走向讨论与人物解读的讨论站点。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "name": "历劫的大师兄总受",
+      "description": "历劫的大师兄总受主题讨论站，整理历劫机制、师门关系与同人创作方法。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么大师兄会成为历劫设定里的高频承受者？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "大师兄通常承担守护与示范的双重职责，道心稳定度最高，责任最重者自然成为历劫的承受者，这为总受的关系位置提供了叙事依据。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "总受在创作讨论里具体指什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "指关系位置与情绪承载者的功能，即被多方牵引、成为情感汇聚中心的人，重点在于其选择逻辑与代价意识。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav-links a').forEach(function(a){a.removeAttribute('aria-current');});
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  /* 作品筛选与搜索 */
+  var input=document.getElementById('searchInput');
+  var chips=document.getElementById('chips');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var hint=document.getElementById('resultHint');
+  var empty=document.getElementById('emptyState');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var text=(card.getAttribute('data-title')+' '+cat+' '+card.textContent).toLowerCase();
+      var catOk=(activeCat==='all')||cat.indexOf(activeCat)>-1;
+      var kwOk=(kw==='')||text.indexOf(kw)>-1;
+      var ok=catOk&&kwOk;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    hint.textContent='共 '+cards.length+' 条内容，当前显示 '+shown+' 条。';
+    empty.classList.toggle('show',shown===0);
+  }
+  chips.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn) return;
+    chips.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');
+    activeCat=btn.getAttribute('data-cat');
+    applyFilter();
+  });
+  input.addEventListener('input',applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var base=parseInt(like.getAttribute('data-base'),10)||0;
+      var pressed=like.getAttribute('aria-pressed')==='true';
+      like.setAttribute('aria-pressed',pressed?'false':'true');
+      like.classList.toggle('liked',!pressed);
+      like.textContent=(pressed?'赞 ':'已赞 ')+(pressed?base:base+1);
+      showToast(pressed?'已取消点赞':'感谢你的认可');
+      return;
+    }
+    var fav=e.target.closest('.fav-btn');
+    if(fav){
+      var on=fav.getAttribute('aria-pressed')==='true';
+      fav.setAttribute('aria-pressed',on?'false':'true');
+      fav.textContent=on?'收藏':'已收藏';
+      showToast(on?'已取消收藏':'已加入收藏夹');
+      return;
+    }
+    var copy=e.target.closest('.copy-btn');
+    if(copy){
+      var text=copy.getAttribute('data-text')||document.title;
+      var done=function(){showToast('链接已复制：'+text);};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(done);
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=text;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');}catch(err){}
+        document.body.removeChild(ta);done();
+      }
+      return;
+    }
+    var reply=e.target.closest('.reply-btn');
+    if(reply){
+      var box=document.getElementById(reply.getAttribute('aria-controls'));
+      if(!box) return;
+      var open=box.hidden===false;
+      box.hidden=open;
+      reply.setAttribute('aria-expanded',open?'false':'true');
+      reply.textContent=open?'展开回复':'收起回复';
+      return;
+    }
+  });
+
+  /* 订阅 */
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  subForm.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var v=subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    showToast('订阅成功，更新将发送至 '+v);
+    subEmail.value='';
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
